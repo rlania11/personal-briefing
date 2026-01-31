@@ -1,0 +1,22 @@
+{
+  "name": "personal-briefing",
+  "version": "1.0.0",
+  "description": "Free daily briefing application that emails curated content at 6am ET",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.72.1",
+    "axios": "^1.13.4",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.2.3",
+    "nodemailer": "^7.0.13",
+    "rss-parser": "^3.13.0"
+  }
+}

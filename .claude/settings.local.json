@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /Users/ricklania/Documents/Claude/Personal\\\\ Briefing && npm init:*)",
+      "Bash(cd /Users/ricklania/Documents/Claude/Personal\\\\ Briefing && npm install:*)",
+      "Bash(node -c:*)",
+      "Bash(node:*)",
+      "Bash(cd:*)"
+    ]
+  }
+}
